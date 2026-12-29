@@ -1,0 +1,103 @@
+AGILE METHODOLOGY
+
+1. Introduction to Agile
+
+Agile is a software development methodology that focuses on flexibility, teamwork, customer satisfaction, and delivering software in small parts.
+
+2. Agile Principles
+
+- Customer satisfaction through early delivery.
+- Accept changing requirements.
+- Frequent delivery of working software.
+- Cooperation between developers and customers.
+- Continuous improvement.
+- Teamwork and communication.
+
+3. Agile Framework – Scrum
+
+Scrum is an Agile framework that organizes work into short periods called sprints.
+
+Scrum Roles
+
+1. Product Owner: Defines project requirements and prioritizes tasks.
+2. Scrum Master: Helps the team follow Scrum practices and removes obstacles.
+3. Development Team: Builds and tests the software.
+
+Scrum Events
+
+1. Sprint Planning: The team selects work for the sprint.
+2. Daily Scrum: A short daily meeting to discuss progress.
+3. Sprint Review: The team demonstrates completed work.
+4. Sprint Retrospective: The team discusses what went well and what to improve.
+
+4. Mock Sprint Scenario: E-Commerce Website
+
+The project is to develop an e-commerce website where customers can register, search for products, add products to a cart, and place orders.
+
+User Stories
+
+1. As a customer, I want to create an account so that I can use the website.
+2. As a customer, I want to log in securely so that my account is protected.
+3. As a customer, I want to view products so that I can choose what to buy.
+4. As a customer, I want to search for products so that I can find items easily.
+5. As a customer, I want to add products to my shopping cart so that I can buy several items.
+6. As a customer, I want to place an order so that I can purchase products.
+7. As a customer, I want to receive order confirmation so that I know my order was successful.
+
+5. Prioritization of User Stories
+
+High priority:
+
+- User registration and login.
+- Product listing and search.
+- Shopping cart.
+
+Medium priority:
+
+- Order placement.
+- Order confirmation.
+
+6. Sprint Task Board
+
+Backlog| To Do| In Progress| Done
+Improve search| Design login page| Develop registration| Create project plan
+Add payment option| Create product list| Develop shopping cart| Identify requirements
+Customer reviews| Test order process| | 
+
+7. Task Estimation and Assignment
+
+Task| Estimated time| Assigned role
+Registration and login| 2 days| Developer 1
+Product listing and search| 2 days| Developer 2
+Shopping cart| 2 days| Developer 3
+Order placement| 2 days| Developer 1
+Testing| 1 day| Whole team
+
+8. Sprint Review
+
+During the sprint review, the team demonstrates completed features such as registration, product listing, and shopping cart functionality. Feedback is collected to improve the next sprint.
+
+9. Sprint Retrospective
+
+The team discusses its performance.
+
+What went well:
+
+- Good teamwork and communication.
+- Tasks were divided among members.
+
+Challenges:
+
+- Limited time.
+- Some technical difficulties.
+- Difficulty estimating tasks.
+
+Improvements:
+
+- Better time management.
+- More frequent communication.
+- Earlier testing.
+
+Conclusion
+
+Agile helps software teams work collaboratively, respond to changes, and deliver useful software in small stages. Scrum provides roles, events, and a structured way to manage Agile projects.
