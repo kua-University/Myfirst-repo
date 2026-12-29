@@ -1,0 +1,94 @@
+SOFTWARE ENGINEERING TOOLS AND SDLC
+
+1. Software Development Life Cycle (SDLC)
+
+SDLC is a systematic process used to develop software from the beginning to the final product.
+
+Phases of SDLC
+
+1. Planning: Identifying the problem, objectives, resources, and project schedule.
+2. Requirements Analysis: Collecting and analyzing users' needs and system requirements.
+3. System Design: Designing the system structure, database, interface, and diagrams.
+4. Implementation: Writing the program code using a programming language.
+5. Testing: Checking the software to identify and correct errors.
+6. Deployment: Installing and making the software available to users.
+7. Maintenance: Updating the software and fixing problems after deployment.
+
+2. UML Diagrams
+
+UML stands for Unified Modeling Language. It is used to visualize and describe the structure and behavior of a software system.
+
+A. Use Case Diagram – Library Management System
+
+Actors:
+
+- Librarian
+- Member
+
+Use cases:
+
+- Borrow Book
+- Return Book
+- Search Catalog
+- Add Book
+
+The librarian can add books and manage book records. Members can search the catalog, borrow books, and return books.
+
+B. Class Diagram – To-Do List Application
+
+Class: Task
+
+- Attributes: id, description, isCompleted
+- Method: markComplete()
+
+Class: User
+
+- Attributes: id, name, email
+- Methods: addTask(), removeTask()
+
+A user can create and manage multiple tasks. Each task stores its description and completion status.
+
+C. Activity Diagram – Login Process
+
+The login process follows these activities:
+
+1. Start.
+2. User enters username and password.
+3. System validates the credentials.
+4. Decision: Are the credentials correct?
+5. If yes, display the dashboard.
+6. If no, display an error message.
+7. End.
+
+3. Code Editors and Linters
+
+Code Editors
+
+A code editor is software used to write and edit program code.
+
+Examples:
+
+- Visual Studio Code (VS Code)
+- Sublime Text
+- Notepad++
+
+VS Code is widely used because it supports many programming languages, extensions, debugging, and syntax highlighting.
+
+Linters
+
+A linter is a tool that checks source code for errors, possible problems, and coding-style issues.
+
+Example: ESLint
+
+ESLint is a linter used for JavaScript. It helps developers identify mistakes and maintain consistent coding styles.
+
+Benefits of Linters
+
+- Identify possible errors.
+- Improve code quality.
+- Maintain consistent formatting.
+- Make code easier to understand and maintain.
+
+Conclusion
+
+SDLC provides an organized approach to software development. UML diagrams help developers understand and communicate system designs, while code editors and linters support writing and maintaining quality software
