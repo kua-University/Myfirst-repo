@@ -1,0 +1,46 @@
+STUDENT ATTENDANCE MANAGEMENT SYSTEM
+
+1. Introduction
+The Student Attendance Management System is a software project designed to record, manage, and monitor student attendance digitally.
+
+2. Problem Statement
+Manual attendance recording takes time and may lead to errors. It is also difficult to track student attendance and prepare reports.
+
+3. Objectives
+- To record student attendance electronically.
+- To reduce paperwork and human errors.
+- To help teachers monitor student attendance.
+- To generate attendance reports.
+
+4. Scope
+- Student registration.
+- Teacher registration.
+- Class management.
+- Recording daily attendance.
+- Viewing attendance history.
+- Generating attendance reports.
+
+5. Functional Requirements
+- The administrator can register students and teachers.
+- Teachers can view their assigned classes.
+- Teachers can mark students as present or absent.
+- The system saves attendance records.
+- Teachers can view attendance history.
+- Administrators can generate attendance reports.
+
+6. Non-Functional Requirements
+- Security: Only authorized users can access the system.
+- Usability: The system should be easy to use.
+- Reliability: Attendance records should be stored correctly.
+- Performance: The system should respond quickly.
+
+7. Basic Project Plan
+Day 1-2: Identify the problem and requirements.
+Day 3-4: Analyze the requirements.
+Day 5-7: Design the system and UML diagrams.
+Day 8-11: Develop the system.
+Day 12-13: Test the system.
+Day 14-15: Prepare documentation and final report.
+
+8. Expected Outcome
+The project is expected to provide an organized and reliable way to record and manage student attendance
